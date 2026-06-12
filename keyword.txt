@@ -1,0 +1,181 @@
+malware
+trojan
+adFraud
+adware
+android malware
+adFraud
+adware
+aggresiveAds
+alien
+android malware
+anonymous
+anti-sandbox
+antidetect
+aptGroup
+attack
+attacker
+AV
+av evasion
+backdoor
+banker
+bankerSpyware
+banking
+banking trojan
+beanShell
+bind shell
+blackLoan
+botnet
+break
+brute
+bug
+bypass
+C2
+camera
+cipher
+clipboard
+cookieStealer
+covid
+crack
+cracking
+crash
+credential
+credential straler
+credit card
+crytojacking
+CVE
+darkComet
+denial of service
+destructive
+disk wiper
+DLL inject
+donot APT
+dropper
+educational purpose
+emotet
+eternalblue
+ethical hacking
+evil
+exfiltrate
+exploit
+fake
+fake AV
+firewall
+force
+fraud
+freeze
+fud
+guLoader
+hacking
+hacking tool
+hancitor
+hiddenAds
+hijack
+icedid
+illegal
+infostealer
+inject
+intruder
+jacker
+joker
+keylogger
+keystroke logger
+leak
+listen
+lock
+lockscreen
+lokibot
+malicious
+malicious downloader
+malicious MACROS
+mirai
+monitor
+monitor mirror
+njrat
+notpetya
+packer
+password
+pe-injection
+pentest
+phish
+pin
+poison
+poison ivy
+privacy
+privilege 
+privilege escalation
+proof of concept
+QakBot
+ransomware
+rat
+RDP
+red team
+redline stealer
+remcos
+reverse shell
+rootkit
+sandworm
+SCADA
+scareware
+secure
+sensitive
+slocker
+SMSThief
+sniffer
+spam
+spoofing 
+spy
+spyNote
+spyware
+stalker
+steal
+stealth
+stuxnet
+TeleRat
+thiefBot
+toxic
+track
+trickbot
+trojan
+UAC
+victim
+virus
+vulnerable
+wannacry
+webhook
+wiperware
+worm
+XploitSpy
+zeus
+flood
+anti-virus
+command and control
+Common Vulnerabilities and Exposures
+DoS
+Dll injection
+exfiltration
+faking
+forcer
+FUD
+icedID
+leakage
+listening
+phishing
+PoC
+Qbot
+RAT
+remote desktop protocol
+rshell
+supervisory control and data acquisition
+security
+stealing
+TelegramRAT
+user account control
+vulnerability
+flooder
+c&c
+fully undetectable
+stealer
+Quackbot
+remote access trojan
+Pinkslipbot
+fishing
